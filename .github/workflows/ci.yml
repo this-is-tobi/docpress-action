@@ -30,7 +30,7 @@ jobs:
       run: echo "BUN_VERSION=$(sed -n 's/^bun = "\(.*\)"/\1/p' mise.toml)" >> "$GITHUB_OUTPUT"
 
   lint:
-    uses: this-is-tobi/github-workflows/.github/workflows/lint-js.yml@55d9e5bfded7ed785088ed5807dbbb46b7c1aa76 # v0
+    uses: this-is-tobi/github-workflows/.github/workflows/lint-js.yml@4d73e676686b83489f09dcd2a555edc6d4f6c3b3 # v0
     needs:
     - expose-vars
     with:
