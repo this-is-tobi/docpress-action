@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.4](https://github.com/this-is-tobi/docpress-action/compare/v0.2.3...v0.2.4) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update actions/deploy-pages to v5.0.1 ([134a85f](https://github.com/this-is-tobi/docpress-action/commit/134a85f1f6e449a58017e0f61334a2607260cdad))
+
 ## [0.2.3](https://github.com/this-is-tobi/docpress-action/compare/v0.2.2...v0.2.3) (2026-11-23)
 
 
