@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.5](https://github.com/this-is-tobi/docpress-action/compare/v0.2.4...v0.2.5) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update docpress to v0.15.4 ([8d78a8d](https://github.com/this-is-tobi/docpress-action/commit/8d78a8d75ea35d324b2b914eadcee4e561851040))
+
 ## [0.2.4](https://github.com/this-is-tobi/docpress-action/compare/v0.2.3...v0.2.4) (2026-11-30)
 
 
