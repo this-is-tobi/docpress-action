@@ -10,7 +10,7 @@ on:
 
 jobs:
   release:
-    uses: this-is-tobi/github-workflows/.github/workflows/release-app.yml@00ad4c6ee177823513a3e63efc3848343de3b9cf # v0
+    uses: this-is-tobi/github-workflows/.github/workflows/release-app.yml@604ddef08348fc274f486e396272fbac2f19de61 # v0
     permissions:
       contents: write
       issues: write
