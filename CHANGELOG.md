@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.9](https://github.com/this-is-tobi/docpress-action/compare/v0.2.8...v0.2.9) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** update actions/upload-pages-artifact to v5.0.1 ([15ef1fe](https://github.com/this-is-tobi/docpress-action/commit/15ef1fe8c1572a9ecaeeff4c65688b6512bd4762))
+
 ## [0.2.8](https://github.com/this-is-tobi/docpress-action/compare/v0.2.7...v0.2.8) (2026-12-15)
 
 
